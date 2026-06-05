@@ -1,4 +1,4 @@
-(defproject dk.ative/docjure "1.14.1-SNAPSHOT"
+(defproject dk.ative/docjure "1.14.1"
   :description "Easily read and write Office documents from Clojure."
   :url "http://github.com/mjul/docjure"
   :license {:name "MIT License"
